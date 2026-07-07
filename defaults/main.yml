@@ -1,0 +1,7 @@
+nrpe_allowed_hosts: []
+
+nrpe_disk_warn_threshold: "20%"
+nrpe_disk_crit_threshold: "10%"
+
+nrpe_load_warn_threshold: "3.0,2.5,2.0"
+nrpe_load_crit_threshold: "3.0,3.0,3.0"
