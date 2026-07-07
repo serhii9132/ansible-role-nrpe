@@ -1,7 +1,9 @@
-nrpe_allowed_hosts: []
+nrpe_allowed_hosts: []                      # List of IP addresses allowed to query this NRPE agent (e.g., ["10.10.0.1"])
 
-nrpe_disk_warn_threshold: "20%"
-nrpe_disk_crit_threshold: "10%"
+# Disk space monitoring (Free space percentage)
+nrpe_disk_warn_threshold: "20%"             # WARNING state if free disk space drops below this percentage
+nrpe_disk_crit_threshold: "10%"             # CRITICAL state if free disk space drops below this percentage
 
-nrpe_load_warn_threshold: "3.0,2.5,2.0"
-nrpe_load_crit_threshold: "3.0,3.0,3.0"
+# System load monitoring (1, 5, and 15-minute load averages)
+nrpe_load_warn_threshold: "3.0,2.5,2.0"     # WARNING state if system load exceeds these values
+nrpe_load_crit_threshold: "3.0,3.0,3.0"     # CRITICAL state if system load exceeds these values
